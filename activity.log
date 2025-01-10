@@ -1891,3 +1891,4 @@
 2025-11-12 14:24:47 add integration tests
 2025-09-06 02:20:55 add changelog
 2025-07-13 13:37:57 fix docker build
+2025-01-10 19:41:42 simplify logic
