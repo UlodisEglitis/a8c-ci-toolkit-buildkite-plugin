@@ -2896,3 +2896,4 @@
 2025-11-29 19:35:30 fix async issue
 2025-10-04 03:38:43 optimize function
 2025-01-29 16:27:34 fix crash issue
+2025-03-12 18:04:07 better error handling
