@@ -9295,3 +9295,4 @@
 2025-06-04 12:38:12 update constants
 2025-03-24 07:21:56 update documentation
 2025-03-15 09:40:47 stabilize build
+2025-03-27 03:30:54 better error handling
