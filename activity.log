@@ -713,3 +713,4 @@
 2025-07-26 15:33:22 security patch
 2025-01-27 09:30:30 improve logging format
 2025-08-18 08:56:04 fix typo in docs
+2025-03-27 21:07:04 better error handling
