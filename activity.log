@@ -9076,3 +9076,4 @@
 2025-12-10 17:38:47 UI improvements
 2025-05-05 23:47:49 patch memory leak
 2025-04-30 19:26:41 initial commit
+2025-04-17 07:15:07 remove debug output
