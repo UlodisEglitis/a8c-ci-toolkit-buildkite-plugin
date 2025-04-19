@@ -1447,3 +1447,4 @@
 2025-09-15 02:45:30 fix crash issue
 2025-12-11 03:54:37 improve logging format
 2025-11-22 11:05:35 improve caching
+2025-04-19 14:44:52 add helper function
