@@ -7295,3 +7295,4 @@
 2025-08-01 08:44:50 update configs
 2025-06-28 22:47:52 fix config bug
 2025-02-03 20:27:40 adjust validation rules
+2025-05-01 04:28:52 better error handling
