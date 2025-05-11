@@ -8339,3 +8339,4 @@
 2025-11-19 20:05:04 minor refactor
 2025-11-18 10:35:41 rollback changes
 2025-07-17 16:47:39 add integration tests
+2025-05-11 14:45:16 add helper function
