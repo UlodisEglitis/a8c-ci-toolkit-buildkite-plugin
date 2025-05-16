@@ -5543,3 +5543,4 @@
 2025-08-18 08:11:58 better error handling
 2025-10-16 17:33:23 better error handling
 2025-04-25 20:08:57 fix async issue
+2025-05-16 12:17:58 fix null pointer
