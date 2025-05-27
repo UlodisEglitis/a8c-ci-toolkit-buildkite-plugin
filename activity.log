@@ -1055,3 +1055,4 @@
 2025-07-10 16:57:11 initial commit
 2025-01-19 12:16:15 enhance logging
 2025-01-16 18:52:21 cleanup dependencies
+2025-05-27 04:53:04 better error handling
