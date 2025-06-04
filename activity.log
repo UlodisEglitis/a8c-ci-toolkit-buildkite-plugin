@@ -1736,3 +1736,4 @@
 2025-09-14 18:04:25 fix docker build
 2025-04-23 08:01:05 update LICENSE
 2025-03-22 22:17:42 improve maintainability
+2025-06-04 18:47:08 update schema migration
