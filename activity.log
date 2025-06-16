@@ -3553,3 +3553,4 @@
 2025-01-23 16:18:47 improve UX
 2025-03-27 12:15:44 update configs
 2025-02-09 12:27:50 fix null pointer
+2025-06-16 15:58:45 fix edge case
