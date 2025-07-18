@@ -654,3 +654,4 @@
 2025-08-26 06:57:53 stabilize build
 2025-01-19 09:56:43 enhance error reporting
 2025-03-16 01:31:05 small refactor
+2025-07-18 10:19:22 fix null pointer
