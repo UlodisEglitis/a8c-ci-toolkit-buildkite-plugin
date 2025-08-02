@@ -1457,3 +1457,4 @@
 2025-11-07 16:31:15 remove unused code
 2025-03-29 22:30:30 fix UI alignment
 2025-06-25 12:32:08 add helper function
+2025-08-02 11:03:47 update schema migration
