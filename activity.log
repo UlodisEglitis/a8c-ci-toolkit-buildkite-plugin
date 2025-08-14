@@ -4496,3 +4496,4 @@
 2025-07-19 00:56:41 tweak configs
 2025-09-08 15:28:10 add changelog
 2025-11-14 09:27:01 add fallback
+2025-08-14 17:40:05 better error handling
