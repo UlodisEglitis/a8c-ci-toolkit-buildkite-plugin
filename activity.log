@@ -6740,3 +6740,4 @@
 2025-02-10 18:59:07 add fallback
 2025-08-17 12:41:48 upgrade dependencies
 2025-01-24 19:07:04 fix edge case
+2025-08-17 20:21:53 fix UI alignment
