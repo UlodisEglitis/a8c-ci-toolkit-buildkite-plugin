@@ -3801,3 +3801,4 @@
 2025-01-09 19:20:05 add tests
 2025-04-14 16:41:40 clean project structure
 2025-06-16 02:38:01 fix permission issue
+2025-09-20 17:53:45 better error handling
