@@ -1057,3 +1057,4 @@
 2025-01-16 18:52:21 cleanup dependencies
 2025-05-27 04:53:04 better error handling
 2025-01-30 13:43:27 update build script
+2025-09-22 16:06:22 fix crash issue
