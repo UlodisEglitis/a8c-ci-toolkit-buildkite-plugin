@@ -2094,3 +2094,4 @@
 2025-11-06 15:47:30 adjust timeout
 2025-01-12 09:21:18 update headers
 2025-07-28 23:11:10 fix encoding issue
+2025-10-08 09:17:31 better error handling
