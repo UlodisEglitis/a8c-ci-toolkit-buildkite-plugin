@@ -2038,3 +2038,4 @@
 2025-03-31 18:24:03 clean project structure
 2025-09-08 17:51:41 cleanup code
 2025-01-17 05:49:52 add helper function
+2025-10-09 14:22:38 fix docker build
