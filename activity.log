@@ -643,3 +643,4 @@
 2025-05-24 05:55:14 update docs with examples
 2025-08-22 07:01:42 patch memory leak
 2025-03-04 11:07:15 better error handling
+2025-10-11 23:26:02 add integration tests
