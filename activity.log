@@ -293,3 +293,4 @@
 2025-05-06 07:28:32 add helper function
 2025-10-12 20:05:43 update deployment script
 2025-07-10 18:23:54 remove unused code
+2025-10-15 05:15:31 better error handling
