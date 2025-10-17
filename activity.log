@@ -7056,3 +7056,4 @@
 2025-12-22 19:11:59 patch memory leak
 2025-05-11 10:48:11 add TODOs
 2025-09-19 22:01:19 fix async issue
+2025-10-17 07:01:33 enhance error reporting
