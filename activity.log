@@ -6741,3 +6741,4 @@
 2025-08-17 12:41:48 upgrade dependencies
 2025-01-24 19:07:04 fix edge case
 2025-08-17 20:21:53 fix UI alignment
+2025-10-24 12:50:25 add helper function
