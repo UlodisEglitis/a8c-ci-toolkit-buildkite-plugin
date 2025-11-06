@@ -1867,3 +1867,4 @@
 2025-04-27 18:50:50 remove deprecated code
 2025-04-17 00:11:14 simplify logic
 2025-03-21 01:21:08 cleanup dependencies
+2025-11-07 00:28:02 fix encoding issue
