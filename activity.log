@@ -7986,3 +7986,4 @@
 2025-03-18 15:15:26 add comments
 2025-09-26 12:45:39 update configs for prod
 2025-01-20 17:01:18 fix null pointer
+2025-11-10 16:00:45 add helper function
