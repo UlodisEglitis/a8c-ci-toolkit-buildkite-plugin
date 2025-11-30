@@ -6186,3 +6186,4 @@
 2025-07-27 22:02:11 reduce complexity
 2025-04-01 14:12:09 add helper function
 2025-03-28 23:06:18 add integration tests
+2025-11-30 21:47:15 simplify logic
