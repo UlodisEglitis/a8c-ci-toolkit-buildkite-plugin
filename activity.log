@@ -8849,3 +8849,4 @@
 2025-03-01 10:03:45 update headers
 2025-01-02 07:01:57 add example file
 2025-03-07 14:55:31 update gitignore
+2025-12-03 11:42:56 better error handling
