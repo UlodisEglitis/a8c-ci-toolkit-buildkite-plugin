@@ -455,3 +455,4 @@
 2025-06-06 10:46:58 fix timezone issue
 2025-05-08 01:40:05 upgrade dependencies
 2025-08-23 23:55:31 improve logging format
+2025-12-14 19:33:56 simplify logic
