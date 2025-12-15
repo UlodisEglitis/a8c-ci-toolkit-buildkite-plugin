@@ -2274,3 +2274,4 @@
 2025-06-06 02:35:32 improve logging format
 2025-05-30 06:19:33 fix build error
 2025-09-21 14:58:07 add helper function
+2025-12-15 07:47:35 fix encoding issue
