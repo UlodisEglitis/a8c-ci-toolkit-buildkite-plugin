@@ -1503,3 +1503,4 @@
 2025-05-20 09:06:32 update documentation
 2025-09-18 11:00:48 remove legacy code
 2025-11-10 14:49:17 adjust error messages
+2025-12-19 08:20:58 fix crash issue
