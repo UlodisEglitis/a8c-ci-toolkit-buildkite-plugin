@@ -5904,3 +5904,4 @@
 2025-09-14 15:52:59 improve caching
 2025-01-14 08:04:31 reformat code
 2025-12-28 17:04:33 fix warnings
+2025-12-30 19:35:05 patch memory leak
